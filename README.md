@@ -2,12 +2,11 @@
 
 A small, fast reading system for the Kindle Paperwhite 3, written from scratch in Rust. The Kindle starts straight into vid, in place of Amazon's home screen and store.
 
-**Newest version: [1.0.4](https://github.com/vidya-hub/vid-updates/releases/latest)**
+**Newest version: [1.0.5](https://github.com/vidya-hub/vid-updates/releases/latest)**
 
-## What is new in 1.0.4
+## What is new in 1.0.5
 
-- The Lab is now Apps, with its own icon
-- Updates only come when you ask: vid no longer looks for them or installs them itself
+- The dots below the books on Home show the right page, at every size
 
 ## What it can do
 
@@ -17,7 +16,7 @@ A small, fast reading system for the Kindle Paperwhite 3, written from scratch i
 <img src="vid-pictures/vid-dark.png" width="32%" alt="The same page in the dark">
 </p>
 
-The films show the real vid, running on a computer. The grey dot is the finger.
+The films show the real vid, running on a computer. The blue dot is a finger touching the screen.
 
 ### Home, the way you want it
 
@@ -140,6 +139,11 @@ vid runs with all rights on the Kindle, and changing how a Kindle starts can go 
 | `LICENSE.txt` | The licence |
 
 ## Earlier versions
+
+**[1.0.4](https://github.com/vidya-hub/vid-updates/releases/tag/v1.0.4)**
+
+- The Lab is now Apps, with its own icon
+- Updates only come when you ask: vid no longer looks for them or installs them itself
 
 **[1.0.3](https://github.com/vidya-hub/vid-updates/releases/tag/v1.0.3)**
 
