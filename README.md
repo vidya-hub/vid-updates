@@ -2,9 +2,17 @@
 
 A small, fast reading system for a jailbroken Kindle Paperwhite 3, written from scratch in Rust.
 
-This page holds the finished versions. A Kindle with vid finds them by itself: **Settings, Updates**. Every version is signed, and vid takes nothing without the right signature.
+**Newest version: [1.0.1](https://github.com/vidya-hub/vid-updates/releases/latest)**
 
-Each version has four files:
+## What is new in 1.0.1
+
+- This is a small test update, sent over Wi-Fi
+- After an update, vid shows once what is new
+- Settings, Updates lists what is new at any time
+
+A Kindle with vid finds this by itself: **Settings, Updates**. Every version is signed, and vid takes nothing without the right signature.
+
+## The files of a version
 
 | File | What it is |
 |---|---|
